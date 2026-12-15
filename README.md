@@ -1,4 +1,12 @@
-# Healthcare Waitlist Analysis Dashboard: Driving Informed Decision-Making 
+# Healthcare · Patient waiting lists
+
+The preview tracks patients waiting for care. Compare the size of the backlog with the distribution of time already spent waiting. A stable total can conceal a growing group of long waits.
+
+[Portfolio](https://khurraminsights.github.io/Portfolio-/) · [Project index](https://github.com/khurraminsights/Portfolio-)
+
+## Project files
+
+- [health dashboard.JPG](./health%20dashboard.JPG)
 
 ![health dashboard](https://github.com/user-attachments/assets/ab57a96c-57d4-47d9-89b3-182f9a07b2c7)
 
@@ -90,4 +98,4 @@ Two trend charts highlight backlog evolution:
 ## Key Takeaway  
 
 The dashboard tells a clear story: **patient backlogs have surged**, largely due to systemic shocks, with **children, older adults, and specific specialities** most affected.  
-By acting strategically — **targeting resources, prioritizing vulnerable groups, and monitoring progress** — healthcare leaders can turn these insights into impactful, patient-centered outcomes.  
+By acting strategically — **targeting resources, prioritizing vulnerable groups, and monitoring progress** — healthcare leaders can turn these insights into impactful, patient-centered outcomes.
